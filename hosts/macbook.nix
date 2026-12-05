@@ -48,6 +48,9 @@
     onActivation.autoUpdate = true;
     onActivation.upgrade = true;
     onActivation.extraFlags = [ "--zap" "--force-cleanup" ];
+    brews = [
+      "herdr"
+    ];
     casks = [
       "font-cica"
       "autodesk-fusion"
